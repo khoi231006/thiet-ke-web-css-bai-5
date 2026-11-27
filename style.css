@@ -1,0 +1,17 @@
+div.ex1 {
+  border: 1px solid red;
+  width: 300px;
+}
+
+div.ex2 {
+  border: 1px solid red;
+  width: 300px;
+  padding: 10px;
+}
+
+div.ex3 {
+  border: 1px solid red;
+  width: 300px;
+  padding: 10px;
+  box-sizing: border-box;
+}
